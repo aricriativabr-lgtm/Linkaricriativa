@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ari Criativa — Comunicação Estratégica</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rosa: #D4006E;
+    --amarelo: #F5C200;
+    --laranja: #F26A1B;
+    --escuro: #1C1410;
+    --creme: #F0E8D8;
+    --off-white: #FAF7F2;
+  }
+
+- { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+background: var(–off-white);
+font-family: ‘Poppins’, sans-serif;
+color: var(–escuro);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+padding: 32px 20px 64px;
+}
+
+.container {
+width: 100%;
+max-width: 500px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 14px;
+}
+
+/* HERO */
+.hero {
+width: 100%;
+background: var(–escuro);
+border-radius: 28px;
+padding: 44px 36px 40px;
+text-align: center;
+position: relative;
+overflow: hidden;
+}
+
+.hero::before {
+content: ‘’;
+position: absolute;
+width: 300px; height: 300px;
+border-radius: 50%;
+background: var(–rosa);
+opacity: 0.12;
+top: -130px; right: -80px;
+}
+
+.hero::after {
+content: ‘’;
+position: absolute;
+width: 180px; height: 180px;
+border-radius: 50%;
+background: var(–amarelo);
+opacity: 0.09;
+bottom: -70px; left: -40px;
+}
+
+.avatar {
+width: 90px; height: 90px;
+border-radius: 50%;
+background: linear-gradient(135deg, var(–rosa), var(–laranja));
+display: flex; align-items: center; justify-content: center;
+font-family: ‘Playfair Display’, serif;
+font-size: 34px; font-weight: 900;
+color: white; font-style: italic;
+margin: 0 auto 18px;
+position: relative; z-index: 1;
+box-shadow: 0 0 0 4px rgba(212,0,110,0.2), 0 0 0 8px rgba(212,0,110,0.08);
+}
+
+.hero-name {
+font-family: ‘Playfair Display’, serif;
+font-size: 32px; font-weight: 900;
+color: var(–off-white);
+line-height: 1.1; margin-bottom: 6px;
+position: relative; z-index: 1;
+}
+
+.hero-name span { color: var(–rosa); font-style: italic; }
+
+.hero-handle {
+font-size: 11px; color: var(–amarelo);
+letter-spacing: 2.5px; margin-bottom: 18px;
+position: relative; z-index: 1;
+text-transform: uppercase;
+}
+
+.hero-divider {
+width: 36px; height: 2px;
+background: var(–rosa);
+margin: 0 auto 18px;
+border-radius: 2px;
+position: relative; z-index: 1;
+}
+
+.hero-tagline {
+font-size: 14px;
+color: rgba(250,247,242,0.65);
+line-height: 1.75;
+position: relative; z-index: 1;
+max-width: 340px; margin: 0 auto 20px;
+}
+
+.hero-bordao {
+display: inline-block;
+background: rgba(212,0,110,0.18);
+border: 1px solid rgba(212,0,110,0.35);
+border-radius: 100px;
+padding: 8px 22px;
+font-size: 12px; color: var(–rosa);
+font-weight: 600; letter-spacing: 0.5px;
+position: relative; z-index: 1;
+}
+
+/* PROPOSTA */
+.proposta {
+width: 100%;
+background: white;
+border-radius: 20px;
+padding: 28px;
+border: 1.5px solid rgba(212,0,110,0.1);
+}
+
+.card-label {
+font-size: 10px; letter-spacing: 3px;
+text-transform: uppercase; color: var(–rosa);
+font-weight: 600; margin-bottom: 12px;
+}
+
+.proposta-titulo {
+font-family: ‘Playfair Display’, serif;
+font-size: 22px; font-weight: 700;
+line-height: 1.3; margin-bottom: 12px;
+color: var(–escuro);
+}
+
+.proposta-titulo em { color: var(–rosa); font-style: italic; }
+
+.proposta-texto {
+font-size: 13.5px; line-height: 1.8; color: #555;
+}
+
+/* SERVIÇOS */
+.servicos-label {
+width: 100%;
+font-size: 10px; letter-spacing: 3px;
+text-transform: uppercase; color: #bbb;
+font-weight: 500; padding-left: 4px;
+}
+
+.servicos-grid {
+width: 100%;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 12px;
+}
+
+.servico-card {
+background: white;
+border-radius: 18px;
+padding: 22px 20px;
+border: 1.5px solid rgba(0,0,0,0.06);
+transition: all 0.25s ease;
+}
+
+.servico-card:hover {
+border-color: var(–rosa);
+transform: translateY(-2px);
+box-shadow: 0 8px 28px rgba(212,0,110,0.1);
+}
+
+.servico-icone {
+font-size: 26px; margin-bottom: 12px; display: block;
+}
+
+.servico-nome {
+font-size: 13px; font-weight: 600;
+color: var(–escuro); margin-bottom: 6px; line-height: 1.3;
+}
+
+.servico-desc {
+font-size: 11.5px; color: #888; line-height: 1.6;
+}
+
+/* DIFERENCIAIS */
+.diferenciais {
+width: 100%;
+background: var(–creme);
+border-radius: 20px;
+padding: 28px;
+}
+
+.dif-item {
+display: flex; align-items: flex-start;
+gap: 14px; margin-bottom: 16px;
+}
+
+.dif-item:last-child { margin-bottom: 0; }
+
+.dif-dot {
+width: 8px; height: 8px;
+border-radius: 50%; background: var(–rosa);
+margin-top: 6px; flex-shrink: 0;
+}
+
+.dif-texto { font-size: 13.5px; line-height: 1.7; color: #444; }
+.dif-texto strong { color: var(–escuro); font-weight: 600; }
+
+/* CTA */
+.cta-section {
+width: 100%;
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.cta-titulo {
+font-family: ‘Playfair Display’, serif;
+font-size: 20px; font-weight: 700;
+text-align: center; color: var(–escuro);
+margin-bottom: 4px;
+}
+
+.cta-titulo span { color: var(–rosa); font-style: italic; }
+
+.btn {
+display: flex; align-items: center;
+gap: 14px; padding: 18px 24px;
+border-radius: 16px; text-decoration: none;
+transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.btn:hover {
+transform: translateY(-3px) scale(1.01);
+box-shadow: 0 16px 40px rgba(0,0,0,0.15);
+}
+
+.btn-primary { background: var(–rosa); color: white; }
+.btn-secondary { background: var(–escuro); color: white; }
+
+.btn-icon {
+width: 44px; height: 44px;
+border-radius: 12px;
+background: rgba(255,255,255,0.15);
+display: flex; align-items: center; justify-content: center;
+font-size: 20px; flex-shrink: 0;
+}
+
+.btn-content { flex: 1; }
+.btn-titulo { font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+.btn-sub { font-size: 11px; opacity: 0.7; }
+.btn-arrow { font-size: 18px; opacity: 0.7; }
+
+/* ASSINATURA */
+.assinatura {
+text-align: center; padding: 8px 0 4px;
+}
+
+.assinatura p { font-size: 12px; color: #bbb; line-height: 1.7; }
+.assinatura strong { color: var(–rosa); font-weight: 600; }
+</style>
+
+</head>
+<body>
+<div class="container">
+
+  <!-- HERO -->
+
+  <div class="hero">
+    <div class="avatar">A</div>
+    <h1 class="hero-name">Ari <span>Criativa</span></h1>
+    <p class="hero-handle">@aricriativa.br</p>
+    <div class="hero-divider"></div>
+    <p class="hero-tagline">Estratégia de comunicação para marcas que querem ser lembradas — não apenas vistas.</p>
+    <span class="hero-bordao">Criatividade que comunica 🌟</span>
+  </div>
+
+  <!-- PROPOSTA -->
+
+  <div class="proposta">
+    <p class="card-label">✦ Para marcas e empresas</p>
+    <h2 class="proposta-titulo">Sua marca merece uma comunicação que <em>conecta de verdade</em></h2>
+    <p class="proposta-texto">Não basta estar nas redes sociais. É preciso ter identidade, mensagem e estratégia. Eu ajudo marcas a construírem presença digital com criatividade e propósito — para que cada post trabalhe pelo seu negócio.</p>
+  </div>
+
+  <!-- SERVIÇOS -->
+
+  <p class="servicos-label">O que eu faço</p>
+  <div class="servicos-grid">
+
+```
+<div class="servico-card">
+  <span class="servico-icone">📱</span>
+  <p class="servico-nome">Gestão de Redes Sociais</p>
+  <p class="servico-desc">Presença consistente, estratégica e com a identidade da sua marca.</p>
+</div>
+
+<div class="servico-card">
+  <span class="servico-icone">🎯</span>
+  <p class="servico-nome">Estratégia de Conteúdo</p>
+  <p class="servico-desc">Planejamento que conecta sua mensagem ao público certo.</p>
+</div>
+
+<div class="servico-card">
+  <span class="servico-icone">🎬</span>
+  <p class="servico-nome">Videomaker & Reels</p>
+  <p class="servico-desc">Vídeos que retêm atenção e geram resultado real.</p>
+</div>
+
+<div class="servico-card">
+  <span class="servico-icone">💡</span>
+  <p class="servico-nome">Consultoria de Comunicação</p>
+  <p class="servico-desc">Diagnóstico e direcionamento para sua marca se posicionar com clareza.</p>
+</div>
+```
+
+  </div>
+
+  <!-- DIFERENCIAIS -->
+
+  <div class="diferenciais">
+    <p class="card-label">Por que a Ari Criativa</p>
+    <div class="dif-item">
+      <div class="dif-dot"></div>
+      <p class="dif-texto"><strong>Comunicação estratégica, não só postagem.</strong> Cada conteúdo tem intenção, mensagem e propósito definidos.</p>
+    </div>
+    <div class="dif-item">
+      <div class="dif-dot"></div>
+      <p class="dif-texto"><strong>Criatividade que vende.</strong> Estética visual e estratégia de negócio caminhando juntas.</p>
+    </div>
+    <div class="dif-item">
+      <div class="dif-dot"></div>
+      <p class="dif-texto"><strong>Olhar humano e autêntico.</strong> Sua marca vai se comunicar de forma verdadeira — e as pessoas sentem isso.</p>
+    </div>
+  </div>
+
+  <!-- CTA -->
+
+  <div class="cta-section">
+    <p class="cta-titulo">Vamos trabalhar <span>juntos?</span></p>
+
+```
+<a href="https://wa.me/5531975073099?text=Olá%20Ari!%20Vi%20seu%20perfil%20e%20quero%20saber%20mais%20sobre%20seus%20serviços%20😊" class="btn btn-primary">
+  <div class="btn-icon">💬</div>
+  <div class="btn-content">
+    <p class="btn-titulo">Falar no WhatsApp</p>
+    <p class="btn-sub">Respondo rápido por aqui</p>
+  </div>
+  <span class="btn-arrow">→</span>
+</a>
+
+<a href="mailto:aricriativa.br@gmail.com" class="btn btn-secondary">
+  <div class="btn-icon">✉️</div>
+  <div class="btn-content">
+    <p class="btn-titulo">Enviar um e-mail</p>
+    <p class="btn-sub">Para propostas e parcerias</p>
+  </div>
+  <span class="btn-arrow">→</span>
+</a>
+```
+
+  </div>
+
+  <!-- ASSINATURA -->
+
+  <div class="assinatura">
+    <p>Feito com criatividade e propósito<br>por <strong>Ari Criativa</strong> 🌟</p>
+  </div>
+
+</div>
+</body>
+</html>
